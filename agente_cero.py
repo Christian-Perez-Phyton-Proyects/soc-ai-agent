@@ -5,7 +5,7 @@ import os
 genai.configure(api_key="")
 
 # 2. El motor que vamos a usar
-modelo = genai.configure(api_key="TU_CLAVE_SECRETA")
+modelo = genai.GenerativeModel('gemini-3-flash-preview')
 
 # 3. Leer el archivo de tu computadora
 ruta_archivo = r"C:\Users\chist\registros_seguridad.txt"
